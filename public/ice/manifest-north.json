@@ -753,10 +753,26 @@
       "sizeKb": 54.9
     },
     {
+      "kind": "max",
+      "year": 2026,
+      "date": "2026-03-13",
+      "extent": 14.358,
+      "file": "n_max_2026.webp",
+      "sizeKb": 58.3
+    },
+    {
+      "kind": "min",
+      "year": 2026,
+      "date": "2026-09-12",
+      "extent": 4.574,
+      "file": "n_min_2026.webp",
+      "sizeKb": 54.9
+    },
+    {
       "kind": "latest",
       "year": 2026,
-      "date": "2026-12-16",
-      "extent": 11.104,
+      "date": "2026-12-17",
+      "extent": 11.343,
       "file": "n_latest_2026.webp",
       "sizeKb": 55.5
     }
